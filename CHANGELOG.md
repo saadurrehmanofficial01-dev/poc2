@@ -1,5 +1,9 @@
 ﻿# Changelog
 
+## [1.0.0] - 2026-03-10
+### Added
+- Unified multi-method extraction orchestrator with Docker Compose and EC2 deployment configurations.
+
 ## [0.3.0] - 2026-03-02
 ### Added
 - DFINE ONNX object detection model for 36-class plumbing symbol detection.
